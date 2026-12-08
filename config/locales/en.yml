@@ -5,3 +5,5 @@ en:
   label_reaction_query_header_display: Reactions column header
   label_reaction_query_header_icon: Icon (thumbs-up)
   label_reaction_query_header_text: Text
+  label_reacted: reacted
+

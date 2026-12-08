@@ -5,3 +5,5 @@ ja:
   label_reaction_query_header_display: リアクション列の見出し
   label_reaction_query_header_icon: アイコン(いいね)
   label_reaction_query_header_text: 文字列
+  label_reacted: リアクション
+
