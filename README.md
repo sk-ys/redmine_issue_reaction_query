@@ -19,6 +19,10 @@ Only reactions on the issue itself are counted. Reactions on notes (journals) ar
   - Lets you list issues you have (or have not) reacted to.
   - Only `<< me >>` is offered. See "Design notes" below.
   - Shown only to logged-in users.
+- **Activity: "Reactions"**
+  - Displays your reaction history in the Activity page.
+  - Shows each reaction with the issue, reaction emoji/type, and timestamp.
+  - Visible only to users who can see the issue.
 
 ## Requirements
 
@@ -51,6 +55,7 @@ The plugin defines one permission, **"Use reaction column and filters"** (`use_r
 - Open the issue list, then add **Reactions** to the columns in the Options section. Click the column header to sort.
 - Add the **Reactions** or **Reacted by** filter in the Filters section.
 - Save the query to keep the columns, filters, and sort order.
+- View your reaction history in the **Activity** page by selecting the **Reactions** activity type.
 
 ## Settings
 

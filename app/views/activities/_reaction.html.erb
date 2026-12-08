@@ -1,0 +1,14 @@
+<p>
+  <strong>
+    <% link_to_issue(reaction.reactable, truncate: true) %>
+  </strong>
+  <% if reaction.emoji.present? %>
+    <span class="reaction-emoji"><%= reaction.emoji %></span>
+  <% end %>
+  <span class="description">
+    <%= l(:label_reacted) %>
+  </span>
+</p>
+<p class="author">
+  <% link_to_user reaction.user %>
+</p>

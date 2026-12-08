@@ -25,3 +25,6 @@ end
 # (see lib/redmine_issue_reaction_query/hooks/model_hook.rb), not here.
 # Referencing the class loads it and registers the hook listener.
 RedmineIssueReactionQuery::Hooks::ModelHook
+
+# Activity provider for displaying reactions in the Activity page
+RedmineIssueReactionQuery::ActivityProvider
